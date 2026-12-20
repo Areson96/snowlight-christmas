@@ -1,0 +1,7 @@
+MediaPipe Tasks Vision, @mediapipe/tasks-vision 0.10.22-rc.20250304
+Copyright The MediaPipe Authors. Apache License 2.0. See LICENSE.txt.
+https://github.com/google-ai-edge/mediapipe
+The unmodified ES module vision_bundle.mjs is named vision.js on this site.
+
+Hand Landmarker (float16, version 1)
+https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task
